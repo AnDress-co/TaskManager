@@ -7,7 +7,6 @@ import org.springframework.web.bind.annotation.*;
 import Project.TaskManager.model.Task;
 import Project.TaskManager.service.TaskService;
 import Project.TaskManager.service.UserService;
-import org.springframework.web.bind.annotation.GetMapping;
 
 
 @Controller

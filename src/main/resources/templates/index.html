@@ -13,7 +13,12 @@
         </div>
     </div>    
     <div class="pt-5 text-center">
-        <button type="button" class="fs-5 fw-semibold btn btn-success">Ver tareas</button>
+        <form th:action="@{/tasks}" class="mb-3">
+            <button type="submit" class="fs-5 fw-semibold btn btn-success">Ver tareas</button>        
+        </form>
+        <form th:action="@{/users}" class="pt-3">
+            <button type="submit" class="fs-5 fw-semibold btn btn-primary">Ver usuarios</button>
+        </form>
     </div>
 </body>
 </html>

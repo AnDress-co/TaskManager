@@ -1,4 +1,4 @@
-package Project.TaskManager.controller;
+package Project.TaskManager.controller.view;
 
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
@@ -30,7 +30,7 @@ public class TaskController {
     
     @PostMapping("/add")
     public String addTask(@ModelAttribute Task task) {
-        taskService.savaTask(task);
+        taskService.saveTask(task);
         return "redirect:/tasks";
     }
 

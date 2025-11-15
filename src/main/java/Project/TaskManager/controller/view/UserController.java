@@ -1,4 +1,4 @@
-package Project.TaskManager.controller;
+package Project.TaskManager.controller.view;
 
 import org.springframework.web.bind.annotation.RequestMapping;
 

@@ -22,8 +22,17 @@ public class TaskService {
         return this.taskRepository.findByUserId(userId);
     }
 
-    public Task savaTask(Task task) {
+    public Task saveTask(Task task) {
         return this.taskRepository.save(task);
+    }
+
+    public Task updateTask(int id, Task updatedTask) {
+        Task existingTask = taskRepository.findById(id).orElseThrow(() -> new RuntimeException("Tarea no encontrada"));
+
+        existingTask.setTitle(updatedTask.getTitle());
+        existingTask.setDescription(updatedTask.getDescription());        
+        
+        return taskRepository.save(existingTask);
     }
 
     public void deleteTask(int idTask) {
